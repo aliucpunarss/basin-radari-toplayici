@@ -10,3 +10,9 @@ com.envanter.basinradari.plist
 snippet_id.txt
 KAYIT.md
 sunucu_snippet.php
+rapor_anahtari.txt
+rapor_snippet.php
+RAPOR-KULLANIM.md
+*.kapali
+*-journal
+rapor_snippet_id.txt
