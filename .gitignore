@@ -1,0 +1,12 @@
+gizli.json
+durum.sqlite
+kilit
+*.log
+alanlar.json
+*.png
+__pycache__/
+.playwright-mcp/
+com.envanter.basinradari.plist
+snippet_id.txt
+KAYIT.md
+sunucu_snippet.php

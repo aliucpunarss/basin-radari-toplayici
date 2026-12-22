@@ -1,0 +1,152 @@
+{
+ "_aciklama": "Profil ve takip kelimeleri siteden otomatik gelir. Buraya yalnız genel konu sorguları yazılır. sicak: her koşuda; donusumlu: sırayla (koşu başına 30); gdelt: her koşuda. surum: Google Haberler ülke sürümü. suz:1 = site savunma süzgecinden geçirsin.",
+ "suzgecli_profiller": [
+  "sarsilmaz"
+ ],
+ "sicak": [
+  {
+   "q": "\"savunma sanayii\" OR \"savunma sanayi\"",
+   "surum": "TR",
+   "bing": true
+  },
+  {
+   "q": "\"Milli Savunma Bakanlığı\" OR \"Türk Silahlı Kuvvetleri\"",
+   "surum": "TR",
+   "suz": 1
+  },
+  {
+   "q": "KIZILELMA OR HÜRJET OR \"milli muharip uçak\" OR \"KAAN uçağı\" OR \"Bayraktar TB3\" OR \"Bayraktar AKINCI\"",
+   "surum": "TR",
+   "bing": true
+  },
+  {
+   "q": "\"insansız hava aracı\" OR SİHA OR \"kamikaze İHA\" OR \"insansız deniz aracı\"",
+   "surum": "TR",
+   "suz": 1
+  },
+  {
+   "q": "\"hava savunma sistemi\" OR \"Çelik Kubbe\" OR \"füze testi\" OR \"atış testi\"",
+   "surum": "TR",
+   "suz": 1
+  },
+  {
+   "q": "\"ALTAY tankı\" OR \"TCG Anadolu\" OR MİLGEM OR \"milli denizaltı\" OR \"TF-2000\" OR \"milli uçak gemisi\"",
+   "surum": "TR"
+  },
+  {
+   "q": "\"savunma ihracatı\" OR \"savunma ve havacılık ihracatı\" OR \"savunma sanayii ihracat\"",
+   "surum": "TR"
+  },
+  {
+   "q": "\"Turkish defense industry\" OR \"Turkish defence industry\" OR \"Turkish drone\" OR \"Turkish drones\"",
+   "surum": "US",
+   "bing": true
+  }
+ ],
+ "donusumlu": [
+  {
+   "q": "TEKNOFEST OR IDEF OR \"SAHA EXPO\" OR \"savunma fuarı\"",
+   "surum": "TR"
+  },
+  {
+   "q": "\"zırhlı araç\" OR \"zırhlı muharebe aracı\" OR \"piyade tüfeği\" OR mühimmat savunma",
+   "surum": "TR",
+   "suz": 1
+  },
+  {
+   "q": "\"elektronik harp\" OR \"radar sistemi\" savunma OR \"savunma projesi\"",
+   "surum": "TR",
+   "suz": 1
+  },
+  {
+   "q": "Bayraktar OR Baykar OR Kizilelma OR \"KAAN fighter\"",
+   "surum": "US"
+  },
+  {
+   "q": "Aselsan OR Roketsan OR Havelsan OR \"Turkish Aerospace\"",
+   "surum": "US"
+  },
+  {
+   "q": "\"Turkish defense\" OR \"Turkish defence\" OR \"Turkish military\" deal",
+   "surum": "GB"
+  },
+  {
+   "q": "\"Turkey\" OR \"Türkiye\" \"defence\" Bayraktar OR Baykar OR Aselsan OR Otokar",
+   "surum": "GB"
+  },
+  {
+   "q": "Türkei Rüstung OR \"türkische Drohne\" OR Bayraktar OR Baykar",
+   "surum": "DE"
+  },
+  {
+   "q": "\"industrie de défense turque\" OR \"drone turc\" OR Bayraktar OR Baykar",
+   "surum": "FR"
+  },
+  {
+   "q": "\"industria de defensa turca\" OR \"dron turco\" OR Bayraktar OR Baykar",
+   "surum": "ES"
+  },
+  {
+   "q": "\"industria della difesa turca\" OR \"drone turco\" OR Bayraktar OR Baykar",
+   "surum": "IT"
+  },
+  {
+   "q": "Байрактар OR Байкар OR \"турецкий беспилотник\" OR Асельсан OR \"турецкий истребитель\"",
+   "surum": "RU"
+  },
+  {
+   "q": "بيرقدار OR بايكار OR أسيلسان OR روكيتسان OR \"الصناعات الدفاعية التركية\" OR \"مسيرة تركية\"",
+   "surum": "SA"
+  },
+  {
+   "q": "بيرقدار OR \"الصناعات الدفاعية التركية\" OR \"المسيرات التركية\" OR \"المقاتلة التركية\"",
+   "surum": "EG"
+  },
+  {
+   "q": "\"indústria de defesa turca\" OR \"drone turco\" OR Bayraktar OR Baykar",
+   "surum": "BR"
+  },
+  {
+   "q": "Μπαϊρακτάρ OR Bayraktar OR \"τουρκικά drones\" OR \"τουρκική αμυντική βιομηχανία\"",
+   "surum": "GR"
+  },
+  {
+   "q": "Bayraktar OR Baykar OR \"turecki dron\" OR \"turecki przemysł obronny\"",
+   "surum": "PL"
+  },
+  {
+   "q": "Байрактар OR Baykar OR \"турецький безпілотник\"",
+   "surum": "UA"
+  },
+  {
+   "q": "Bayraktar OR Baykar OR \"drone Turki\" OR \"industri pertahanan Turki\" OR \"jet tempur KAAN\"",
+   "surum": "ID"
+  },
+  {
+   "q": "Bayraktar OR Baykar OR \"Turkish drone\" OR \"KAAN\" Pakistan Turkey defence",
+   "surum": "PK"
+  },
+  {
+   "q": "Bayraktar OR \"Turkish drone\" OR \"Turkey defence\" OR \"Turkiye defence\"",
+   "surum": "IN"
+  },
+  {
+   "q": "バイラクタル OR \"トルコ 無人機\" OR \"トルコ 防衛産業\"",
+   "surum": "JP"
+  },
+  {
+   "q": "바이락타르 OR \"튀르키예 방산\" OR \"튀르키예 드론\"",
+   "surum": "KR"
+  },
+  {
+   "q": "Bayraktar OR Baykar OR \"Turkse drone\" OR \"Turkse defensie-industrie\"",
+   "surum": "NL"
+  }
+ ],
+ "gdelt": [
+  "(aselsan OR roketsan OR havelsan OR baykar OR bayraktar OR kizilelma OR otokar OR fnss)",
+  "(\"turkish defense\" OR \"turkish defence\" OR \"turkish drone\" OR \"turkish aerospace\")",
+  "(\"savunma sanayii\" OR \"savunma sanayi\") sourcelang:turkish",
+  "(\"milli savunma\" OR \"hava savunma\" OR \"insansiz hava\") sourcelang:turkish"
+ ]
+}

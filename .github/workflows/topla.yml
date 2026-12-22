@@ -1,0 +1,36 @@
+name: basin-radari-toplayici
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: toplayici
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            durum.sqlite
+            alanlar.json
+          key: durum-${{ github.run_id }}
+          restore-keys: durum-
+      - name: Topla ve siteye yolla
+        env:
+          EMR_SITE: https://envantermedya.com
+          EMR_KULLANICI: ${{ secrets.EMR_KULLANICI }}
+          EMR_PAROLA: ${{ secrets.EMR_PAROLA }}
+        run: python3 -u topla.py --zorla
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            durum.sqlite
+            alanlar.json
+          key: durum-${{ github.run_id }}
