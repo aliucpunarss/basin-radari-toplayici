@@ -141,6 +141,30 @@
   {
    "q": "Bayraktar OR Baykar OR \"Turkse drone\" OR \"Turkse defensie-industrie\"",
    "surum": "NL"
+  },
+  {
+   "q": "\"Haluk Gorgun\" OR \"Haluk Görgün\" OR \"Presidency of Defence Industries\" OR \"Presidency of Defense Industries\"",
+   "surum": "US"
+  },
+  {
+   "q": "\"Haluk Gorgun\" OR \"Turkish defence industry\" OR \"Turkish defense industry\"",
+   "surum": "GB"
+  },
+  {
+   "q": "\"هالوك غورغون\" OR \"رئاسة الصناعات الدفاعية التركية\" OR \"الصناعات الدفاعية التركية\"",
+   "surum": "SA"
+  },
+  {
+   "q": "\"هالوك غورغون\" OR \"الصناعات الدفاعية التركية\" OR بيرقدار",
+   "surum": "EG"
+  },
+  {
+   "q": "\"Халук Гёргюн\" OR \"Халук Гергюн\" OR \"оборонной промышленности Турции\" OR Байрактар",
+   "surum": "RU"
+  },
+  {
+   "q": "\"Χαλούκ Γκιοργκιούν\" OR \"τουρκική αμυντική βιομηχανία\" OR Μπαϊρακτάρ",
+   "surum": "GR"
   }
  ],
  "gdelt": [
