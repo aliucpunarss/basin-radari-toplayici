@@ -44,7 +44,7 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 
 ASGARI_ARA = 35 * 60        # iki koşu arası en az süre (sn)
 SAGLIK_SINIRI = 12.0        # durum ucu bundan yavaşsa site yorgun sayılır (sn)
-DONUSUMLU_ADET = 30         # koşu başına dönüşümlü sorgu
+DONUSUMLU_ADET = 48         # koşu başına dönüşümlü sorgu
 COZME_BUTCESI = 350         # koşu başına çözülecek Google bağlantısı
 AZAMI_GONDERIM = 1200       # koşu başına siteye yollanacak haber
 PARTI = 150

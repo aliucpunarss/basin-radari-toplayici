@@ -165,6 +165,62 @@
   {
    "q": "\"Χαλούκ Γκιοργκιούν\" OR \"τουρκική αμυντική βιομηχανία\" OR Μπαϊρακτάρ",
    "surum": "GR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) (site:dha.com.tr OR site:iha.com.tr OR site:t24.com.tr OR site:posta.com.tr OR site:tvnet.com.tr OR site:vatan.com.tr)",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) (site:yenicaggazetesi.com.tr OR site:milligazete.com.tr OR site:gazeteoksijen.com OR site:bpthaber.com OR site:trhaber.com OR site:fokusplus.com)",
+   "surum": "TR"
+  },
+  {
+   "q": "(site:savunmahatti.com OR site:tabyadijital.com OR site:ssbulten.com.tr OR site:m5dergi.com OR site:mavivatan.net OR site:savunmasanayi.org)",
+   "surum": "TR"
+  },
+  {
+   "q": "(site:turdef.com OR site:globalsavunma.com.tr OR site:savtek.com.tr OR site:sihaturk.com OR site:millimudafaa.com.tr OR site:gdh.digital)",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:trthaber.com",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:ntv.com.tr",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:cnnturk.com",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:haberturk.com",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:haberglobal.com.tr",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:ahaber.com.tr",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:tgrthaber.com",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:halktv.com.tr",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:sozcu.com.tr",
+   "surum": "TR"
+  },
+  {
+   "q": "(\"savunma sanayii\" OR SSB OR \"Haluk Görgün\" OR ASELSAN OR ROKETSAN OR TUSAŞ OR Baykar OR KIZILELMA OR KAAN) site:tv100.com",
+   "surum": "TR"
   }
  ],
  "gdelt": [

@@ -16,3 +16,6 @@ RAPOR-KULLANIM.md
 *.kapali
 *-journal
 rapor_snippet_id.txt
+grok_esle.py
+ulusal_liste.json
+kacan.py
